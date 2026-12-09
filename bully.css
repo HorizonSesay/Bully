@@ -1,0 +1,50 @@
+.navbar ul{
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    border-radius: 6px;
+    background-color: #7a0000;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+    background-color: #3d0000;
+    margin-right: 15px;
+    border-radius: 9px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    
+}
+
+.navbar a:hover{
+    background-color: #D9361E;
+    border-radius: 6px;
+}
+
+#mee{
+    background-color: #7a0000;
+    overflow: auto;
+    color: white;
+    padding: 15px;
+    border-radius: 9px;
+    display: flexbox;
+}
+
+#fee{
+    display: flex;
+    justify-content: center;
+}
+
+body{
+    background-color: black;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+
